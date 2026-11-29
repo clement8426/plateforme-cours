@@ -1,13 +1,13 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "comptes": {
-  "mcp": 2804,
+  "mcp": 2809,
   "plugins": 1008,
-  "skills": 8751
+  "skills": 8752
  },
  "trouves": {
-  "mcp": 65950,
-  "plugins": 19717,
+  "mcp": 66509,
+  "plugins": 19714,
   "skills": 20078
  },
  "sources": [
@@ -63,7 +63,7 @@
   },
   {
    "nom": "skills aws/agent-toolkit-for-aws",
-   "n": 225,
+   "n": 227,
    "ok": true
   },
   {
@@ -152,8 +152,23 @@
    "ok": true
   },
   {
+   "nom": "recherche filename:marketplace.json path:.claude-plugin",
+   "n": 0,
+   "ok": true
+  },
+  {
+   "nom": "recherche filename:plugin.json path:.claude-plugin",
+   "n": 0,
+   "ok": true
+  },
+  {
+   "nom": "recherche filename:SKILL.md",
+   "n": 0,
+   "ok": true
+  },
+  {
    "nom": "enrichissement GitHub",
-   "n": 54089,
+   "n": 54217,
    "ok": true
   }
  ],
