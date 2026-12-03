@@ -1,14 +1,14 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "comptes": {
-  "mcp": 2828,
-  "plugins": 1013,
-  "skills": 8719
+  "mcp": 2884,
+  "plugins": 1015,
+  "skills": 8726
  },
  "trouves": {
-  "mcp": 68709,
-  "plugins": 19696,
-  "skills": 20114
+  "mcp": 69696,
+  "plugins": 19670,
+  "skills": 20108
  },
  "sources": [
   {
@@ -123,7 +123,7 @@
   },
   {
    "nom": "Google Cloud",
-   "n": 83,
+   "n": 85,
    "ok": true
   },
   {
@@ -153,7 +153,7 @@
   },
   {
    "nom": "enrichissement GitHub",
-   "n": 54786,
+   "n": 55151,
    "ok": true
   }
  ],
