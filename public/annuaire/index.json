@@ -1,14 +1,14 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "comptes": {
-  "mcp": 3088,
-  "plugins": 1017,
-  "skills": 8728
+  "mcp": 3108,
+  "plugins": 1035,
+  "skills": 8747
  },
  "trouves": {
-  "mcp": 70742,
-  "plugins": 19669,
-  "skills": 20096
+  "mcp": 71864,
+  "plugins": 21519,
+  "skills": 22393
  },
  "sources": [
   {
@@ -38,7 +38,7 @@
   },
   {
    "nom": "marketplace cursor/plugins",
-   "n": 166,
+   "n": 182,
    "ok": true
   },
   {
@@ -58,12 +58,12 @@
   },
   {
    "nom": "skills google/skills",
-   "n": 229,
+   "n": 233,
    "ok": true
   },
   {
    "nom": "skills aws/agent-toolkit-for-aws",
-   "n": 233,
+   "n": 234,
    "ok": true
   },
   {
@@ -133,7 +133,7 @@
   },
   {
    "nom": "extensions Gemini",
-   "n": 2198,
+   "n": 6214,
    "ok": true
   },
   {
@@ -153,7 +153,7 @@
   },
   {
    "nom": "enrichissement GitHub",
-   "n": 55495,
+   "n": 58972,
    "ok": true
   }
  ],
