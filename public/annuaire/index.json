@@ -1,14 +1,14 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "comptes": {
-  "mcp": 3271,
-  "plugins": 1256,
-  "skills": 8683
+  "mcp": 3458,
+  "plugins": 1261,
+  "skills": 8690
  },
  "trouves": {
-  "mcp": 79296,
-  "plugins": 28294,
-  "skills": 22874
+  "mcp": 80407,
+  "plugins": 28336,
+  "skills": 22935
  },
  "sources": [
   {
@@ -38,7 +38,7 @@
   },
   {
    "nom": "marketplace cursor/plugins",
-   "n": 331,
+   "n": 333,
    "ok": true
   },
   {
@@ -58,7 +58,7 @@
   },
   {
    "nom": "skills google/skills",
-   "n": 241,
+   "n": 243,
    "ok": true
   },
   {
@@ -133,7 +133,7 @@
   },
   {
    "nom": "extensions Gemini",
-   "n": 7118,
+   "n": 7209,
    "ok": true
   },
   {
@@ -153,7 +153,7 @@
   },
   {
    "nom": "enrichissement GitHub",
-   "n": 63571,
+   "n": 63901,
    "ok": true
   }
  ],
