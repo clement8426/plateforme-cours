@@ -1,14 +1,14 @@
 {
  "date": "2026-12-20",
  "comptes": {
-  "mcp": 3583,
+  "mcp": 3584,
   "plugins": 1324,
-  "skills": 8715
+  "skills": 8716
  },
  "trouves": {
-  "mcp": 85831,
-  "plugins": 28562,
-  "skills": 23278
+  "mcp": 85968,
+  "plugins": 28574,
+  "skills": 23280
  },
  "sources": [
   {
@@ -133,7 +133,7 @@
   },
   {
    "nom": "extensions Gemini",
-   "n": 7753,
+   "n": 7768,
    "ok": true
   },
   {
@@ -152,23 +152,8 @@
    "ok": true
   },
   {
-   "nom": "recherche filename:marketplace.json path:.claude-plugin",
-   "n": 0,
-   "ok": true
-  },
-  {
-   "nom": "recherche filename:plugin.json path:.claude-plugin",
-   "n": 0,
-   "ok": true
-  },
-  {
-   "nom": "recherche filename:SKILL.md",
-   "n": 0,
-   "ok": true
-  },
-  {
    "nom": "enrichissement GitHub",
-   "n": 65700,
+   "n": 65714,
    "ok": true
   }
  ],
